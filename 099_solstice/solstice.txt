@@ -1,0 +1,8 @@
+# http://www.graphviz.org/content/cluster
+
+digraph G {
+    longer[label="days get\n longer"]
+    shorter[label="days get\n shorter"]
+    longer->shorter->longer
+    label="\n Fig. 60. Solstice"
+}

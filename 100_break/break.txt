@@ -1,0 +1,33 @@
+# http://www.graphviz.org/content/cluster
+
+digraph G {
+    r1[style=invisible]
+    r2[style=invisible]
+    r3[style=invisible]
+    r4[style=invisible]
+    r5[style=invisible]
+    r1->r2->r3->r4->r5[color=transparent]
+    {rank=same
+    r1->begin->10->mouth[color=transparent]
+    }
+    begin->end->begin
+    10->20->10
+    mouth->tail->mouth
+
+    true->false->true
+    live->die->live
+    wake->sleep->wake
+    {
+        rank=same
+      r3->true->live->wake[color=transparent]
+    }    
+
+    {
+        rank=same
+        space1[style=invisible]
+        space2[style=invisible]
+    r5->space1->break->space2[color=transparent]
+    }
+    label="\n Fig. 61. Loop breaks."
+}
+
